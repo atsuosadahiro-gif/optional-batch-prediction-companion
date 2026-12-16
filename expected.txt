@@ -1,0 +1,13 @@
+Machin, four derivative signs, c* and cf enclosures OK
+small batch strict margin 0.024
+upper endpoint strict margin 0.004663
+lower endpoint strict margin 0.008164115
+minority 1 strict margin 0.0162277561
+minority 2 strict margin 0.00096211005
+cap squared strict margin 0.0213853189
+classification squared strict margin 0.0363795694
+minimizing R strict margin 0.00141194575
+clipped squared strict margin 0.0363304815
+tilt optimizer strict margin 0.0297681461
+exact lattice tails 3383
+two-prior minimax regret 9/1792

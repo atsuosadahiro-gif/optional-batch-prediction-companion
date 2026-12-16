@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software and the linked paper."
+title: "Sharp moment requirements for binary prediction with optional batch observations — computational companion"
+version: "1.0.0"
+authors:
+  - family-names: Sadahiro
+    given-names: Atsuo
+    orcid: "https://orcid.org/0009-0007-0245-0426"
+license: MIT
+url: "https://hexagonmath.org/2612.02659v1"

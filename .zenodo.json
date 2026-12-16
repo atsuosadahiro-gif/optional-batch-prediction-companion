@@ -1,0 +1,9 @@
+{
+ "title":"Sharp moment requirements for binary prediction with optional batch observations — computational companion",
+ "upload_type":"software",
+ "version":"1.0.0",
+ "creators":[{"name":"Sadahiro, Atsuo","orcid":"0009-0007-0245-0426"}],
+ "description":"Exact rational checks for critical constants, finite lattice tails and a two-prior minimax example. These checks cover selected results only. Code developed with assistance from OpenAI ChatGPT.",
+ "license":"MIT",
+ "related_identifiers":[{"identifier":"https://hexagonmath.org/2612.02659v1","relation":"isSupplementTo","scheme":"url"}]
+}
